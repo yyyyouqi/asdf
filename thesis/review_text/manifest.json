@@ -170,17 +170,17 @@
     },
     "lesson-plan": {
       "word": "离子反应复习课_30分钟教案_细化版.docx",
-      "sha256": "07f043df6a3f2a75fa781346033478315a7765cc76ab11532b18d977c31a1573",
-      "modified_at": "2026-11-30T11:56:04+08:00",
+      "sha256": "5cc5bf57f287dd1f10ce28c6d0c0b696f1c19d5602a4af09b82237d2a724a914",
+      "modified_at": "2026-11-30T17:12:13+08:00",
       "source": {
-        "paragraphs_total": 100,
-        "paragraphs_with_text": 99,
+        "paragraphs_total": 83,
+        "paragraphs_with_text": 82,
         "tables": 1,
         "math": 0,
         "notes": 0,
         "drawings": 0
       },
-      "extracted_paragraphs_with_text": 99,
+      "extracted_paragraphs_with_text": 82,
       "tables_in_markdown": 1,
       "html_tables": 1,
       "repaired_reader_table_grids": 0,
@@ -195,16 +195,16 @@
       "issues": [
         "Word 包内资源 [`image1.png`](../assets/lesson-plan/image1.png) 未定位到正文引用；原图保留，待人工核验。"
       ],
-      "generated_at": "2026-11-30T17:08:50+08:00",
+      "generated_at": "2026-11-30T17:12:59+08:00",
       "outputs": {
         "assets/lesson-plan/image1.png": "a5d3474f5af231f8125369dda876031183f1c5ab4596931f32e4ac635cbe1b40",
-        "lesson-plan/01.md": "03a209058ab59cc793b3ee7bb341109932fd78f559a2c35ad48ad96e8c5206b9"
+        "lesson-plan/01.md": "aed82dfbf23d74f3d965bc71508f19ef346457efe80fbc8eef6c428f5f723ffd"
       }
     },
     "worksheet": {
       "word": "离子反应复习课_随堂学习单与研究工具.docx",
-      "sha256": "5ea4293a0c6cca4c3758f40cfa033b6de8cad0770ccd2d964ca8ba11b3c1c480",
-      "modified_at": "2026-11-30T11:56:04+08:00",
+      "sha256": "dd2bd21b2a499237a94a44da5f71e034d1ec0fb79c1b54046fe690f06c0782e7",
+      "modified_at": "2026-11-30T17:12:13+08:00",
       "source": {
         "paragraphs_total": 23,
         "paragraphs_with_text": 20,
@@ -226,9 +226,9 @@
         }
       ],
       "issues": [],
-      "generated_at": "2026-11-30T17:08:50+08:00",
+      "generated_at": "2026-11-30T17:12:59+08:00",
       "outputs": {
-        "worksheet/01.md": "e1edb8f0a56623fb37b078150a509ae91eaf2b6354566ccb6ce99f0f79894dcd"
+        "worksheet/01.md": "66d40eb97582b0afc3c7244701cf2c310a5df2011aa442ac23e81ce51bbd48ba"
       }
     }
   }
