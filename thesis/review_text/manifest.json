@@ -100,18 +100,18 @@
     },
     "appendix": {
       "word": "附录-实证研究工具汇编-1129.docx",
-      "sha256": "723fa7aed75ca91c1c99eba7a487a55e650920a154f6ea27d5061348e14f6f54",
-      "modified_at": "2026-11-30T12:11:00+08:00",
+      "sha256": "f6104b2d60cee586c6b675051b22d4e824f2189daa61866e3edf17492f032921",
+      "modified_at": "2026-11-30T17:10:49+08:00",
       "source": {
-        "paragraphs_total": 1083,
-        "paragraphs_with_text": 963,
-        "tables": 19,
+        "paragraphs_total": 1120,
+        "paragraphs_with_text": 1000,
+        "tables": 20,
         "math": 0,
         "notes": 0,
         "drawings": 0
       },
-      "extracted_paragraphs_with_text": 963,
-      "tables_in_markdown": 19,
+      "extracted_paragraphs_with_text": 1000,
+      "tables_in_markdown": 20,
       "html_tables": 0,
       "repaired_reader_table_grids": 1,
       "math_in_markdown": 0,
@@ -155,17 +155,17 @@
         }
       ],
       "issues": [],
-      "generated_at": "2026-11-30T17:08:50+08:00",
+      "generated_at": "2026-11-30T17:11:27+08:00",
       "outputs": {
-        "appendix/01.md": "69f4ae85e40a64be48cff207724d6b172c5a032a708ec038c1f9effb389d657a",
-        "appendix/02.md": "8a025200347a809349b61e781a579da6575632e6db0d1012d4dd43910d04ad5c",
-        "appendix/03.md": "30d76289bb2f7c44e5d0cbe5fa6149214bf0ed475e057e740ebcfb8b9eeae393",
-        "appendix/04.md": "d8c05b96a1e5649fa3ff88cc36aa2c51cd7705ac545e1272dfc0bf19140aa56d",
-        "appendix/05.md": "0c1023c0c287dc0ff1ed19e464b5901c82df313e5f87c6e6832ba1e5921e0ec9",
-        "appendix/06.md": "28b6c10b4e6969430512746abe41a03fb37ee1a21273d235a590773918ec8467",
-        "appendix/07.md": "eabf14352fe9aacb7b81c5dffc8cd5b41ce0831cb9c1cf13f56e56169000dd0c",
-        "appendix/08.md": "1df0253b3997e9d89ce32d8b0cf08bd772e91788cae094265c97e38fcd8de617",
-        "appendix/09.md": "d3d7143656e7410405ec766bf13295c17aa6cfeac7e47df9a9f6a2402e83129e"
+        "appendix/01.md": "783189d949e226094bc50da6a93cf8cd7be6935be3445fbb3ee1be4a21bf6a4c",
+        "appendix/02.md": "fd09d0a835adde339a53cdda6ff6a974700b24acde446fb17f2b0992739ddb61",
+        "appendix/03.md": "788fce9566a4f72ea015892a31862214389cd5eb17f63dae04bc4fccdefd1ddb",
+        "appendix/04.md": "46b5c9f60c3ff44c5b28607c002675232d25a3237bb90c5008e7577848f32e1e",
+        "appendix/05.md": "da38e171a9d5cd7e8f35ddbed129167046f8bea0d8a7939bc5a2d1cbd34aafab",
+        "appendix/06.md": "45d00a64a7a12f0db80b7c912568e9bb2513006c82203c53cd8fd16b0b4a9324",
+        "appendix/07.md": "14021d66c946a3517fb50abdb593203640667eade68320858eea8e11bf3843b4",
+        "appendix/08.md": "cd3e984718265e4d798ebb27358957e31aca694033fd5bbddd3db8446b2057c5",
+        "appendix/09.md": "4f42d76dece64b6f5466789745924421584ba9ad22393d2af299e5ec5986f867"
       }
     },
     "lesson-plan": {
