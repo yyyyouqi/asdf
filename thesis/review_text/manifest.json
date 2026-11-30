@@ -3,8 +3,8 @@
   "documents": {
     "chapters-1-4": {
       "word": "论文修改稿-第一至四章-1129.docx",
-      "sha256": "7960c54d6b7285d7ffb874f72f9a699970380ed6a871e87e8b30bf9bd92ebaf9",
-      "modified_at": "2026-11-30T17:06:59+08:00",
+      "sha256": "01ff9efa4d530bbfa3695177573550dbecf5803f91607ba67073137991ad428c",
+      "modified_at": "2026-11-30T18:27:00+08:00",
       "source": {
         "paragraphs_total": 755,
         "paragraphs_with_text": 735,
@@ -42,15 +42,15 @@
         }
       ],
       "issues": [],
-      "generated_at": "2026-11-30T17:08:50+08:00",
+      "generated_at": "2026-11-30T18:31:45+08:00",
       "outputs": {
         "assets/chapters-1-4/image1.png": "c0e100fff33b54a21064f02936450905a4c4c137deded3c155ac1ac48f326743",
         "assets/chapters-1-4/image2.png": "67bb43c1a84377862a763f4035c85a9222e0ca91ca50f3bedd67544038d333b6",
-        "chapters-1-4/01.md": "c2ff2822cc7274c2d6568ae502c7288a0f1a638bbf72d54f77ca79ea93b3e8b7",
-        "chapters-1-4/02.md": "bc3044bde487e1b62c1eba43ab3b8bab9219fcf95f74b2e7656894f21d103851",
-        "chapters-1-4/03.md": "a790651bbc3634e695545505e338b8ab530801b28b90bb1c8f5ef120f5ddefa0",
-        "chapters-1-4/04.md": "55b47543b64bbd5f044f5b5583a0dca0fb2a75764cde58eb0984d484e7fd7fb7",
-        "chapters-1-4/05.md": "29973a6f75076d35f37b7cdae339cb22235e36d45a3d88df808441444cf79ab5"
+        "chapters-1-4/01.md": "20c3a71860d0427a314e30ac491579d67fd4d5c60de62d8899bc0adbf548965a",
+        "chapters-1-4/02.md": "b6b55b35fa801f01fe5d2e3ab1c938903826655a46b7fa8bd8b9be86a27f4b7c",
+        "chapters-1-4/03.md": "43907b12df9579f69e08b4a17993a7235cd72fdc5eadc7608fdaf697ab039d46",
+        "chapters-1-4/04.md": "8fb1ab8d0e8c7728a900be6430cbb9f035cabd2386d1a06904144b64312d5d4d",
+        "chapters-1-4/05.md": "7b8305060f16350e2627b24d394cac704acd7c2e3c2b49e9c5a4c0cfd6fa0a3f"
       }
     },
     "chapters-5-7": {
