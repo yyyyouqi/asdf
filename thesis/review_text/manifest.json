@@ -170,8 +170,8 @@
     },
     "lesson-plan": {
       "word": "离子反应复习课_30分钟教案_细化版.docx",
-      "sha256": "5cc5bf57f287dd1f10ce28c6d0c0b696f1c19d5602a4af09b82237d2a724a914",
-      "modified_at": "2026-11-30T17:12:13+08:00",
+      "sha256": "94de5006c08a970e1bfefd737c50be97676f23a4f2927a2c3f6df4e54119a110",
+      "modified_at": "2026-11-30T18:19:05+08:00",
       "source": {
         "paragraphs_total": 83,
         "paragraphs_with_text": 82,
@@ -192,13 +192,10 @@
           "section": "教案"
         }
       ],
-      "issues": [
-        "Word 包内资源 [`image1.png`](../assets/lesson-plan/image1.png) 未定位到正文引用；原图保留，待人工核验。"
-      ],
-      "generated_at": "2026-11-30T17:12:59+08:00",
+      "issues": [],
+      "generated_at": "2026-11-30T18:21:43+08:00",
       "outputs": {
-        "assets/lesson-plan/image1.png": "a5d3474f5af231f8125369dda876031183f1c5ab4596931f32e4ac635cbe1b40",
-        "lesson-plan/01.md": "aed82dfbf23d74f3d965bc71508f19ef346457efe80fbc8eef6c428f5f723ffd"
+        "lesson-plan/01.md": "678651907f8b4279889adbee7b89ee8b1f60b1edcb829610e6f1d3f558ea64ea"
       }
     },
     "worksheet": {
