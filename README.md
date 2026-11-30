@@ -11,6 +11,8 @@
 
 ## 一、当前唯一工作基线：1129 文件名的 11-30 二审精修版
 
+**官端阅读入口：[论文正文 Markdown 镜像](thesis/review_text/INDEX.md)。** 本地 Word 是唯一正文原件；镜像按章和工具类别拆分，不作为独立修订稿。[版本与校验清单](thesis/review_text/manifest.json)记录源 Word SHA256、生成时间和结构核对结果。
+
 接手先读：[致后续LLM的论文写作交接指南与文风规范](thesis/致后续LLM的论文写作交接指南与文风规范.md)，再核对以下 Word 文件：
 
 - [第一至四章论文修改稿](thesis/论文修改稿-第一至四章-1129.docx)
@@ -73,3 +75,9 @@
 7. 课堂实施后先整理真实数据、编码和反例，再据实撰写第五至七章；不填造人数、轨迹、显著性或研究结果。
 
 目前仓库尚不能证明课堂已实施、学校许可已取得、预实验已完成或真实实证数据已收集。后续接手以最新 Word 和本页为准；如与历史审阅单冲突，以最新文件及作者最新决定为准。
+
+## 论文镜像同步
+
+本机任务 `asdf-thesis-text-mirror` 在配置任务的 Windows 用户登录时每 5 分钟检查这五份本地 Word。源有变化时，重新生成对应镜像并校验正文，在同一次 Git 提交中同步 Word 和 Markdown。校验或推送失败不会更新成功缓存，下次自动重试；不修改本地 Word，不强制推送。同步状态在本机 `%LOCALAPPDATA%/ThesisTextMirror`。
+
+换机时可运行 [任务安装脚本](scripts/install_thesis_mirror.ps1)，参数为 `-SourceDir`（毕设目录）、`-Pandoc`（Pandoc 3.9 可执行文件）和可选的 `-Python`。需已有 GitHub 推送凭据；仅预览生成可直接运行 [转换脚本](scripts/mirror_thesis.py)，用 `--source-dir` 指向本地 Word 目录、`--repo` 指向单独的检出目录。

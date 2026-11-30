@@ -1,0 +1,235 @@
+{
+  "generator_sha256": "4cc771f8ae3c6d4250cf8427eed326aafb90f0e2d39489b86c69666308484804",
+  "documents": {
+    "chapters-1-4": {
+      "word": "论文修改稿-第一至四章-1129.docx",
+      "sha256": "7960c54d6b7285d7ffb874f72f9a699970380ed6a871e87e8b30bf9bd92ebaf9",
+      "modified_at": "2026-11-30T17:06:59+08:00",
+      "source": {
+        "paragraphs_total": 755,
+        "paragraphs_with_text": 735,
+        "tables": 18,
+        "math": 0,
+        "notes": 0,
+        "drawings": 2
+      },
+      "extracted_paragraphs_with_text": 735,
+      "tables_in_markdown": 18,
+      "html_tables": 0,
+      "repaired_reader_table_grids": 0,
+      "math_in_markdown": 0,
+      "notes_in_markdown": 0,
+      "files": [
+        {
+          "path": "chapters-1-4/01.md",
+          "section": "卷首及说明"
+        },
+        {
+          "path": "chapters-1-4/02.md",
+          "section": "第一章 绪论"
+        },
+        {
+          "path": "chapters-1-4/03.md",
+          "section": "第二章 文献综述"
+        },
+        {
+          "path": "chapters-1-4/04.md",
+          "section": "第三章 理论基础与理论框架"
+        },
+        {
+          "path": "chapters-1-4/05.md",
+          "section": "第四章 研究设计"
+        }
+      ],
+      "issues": [],
+      "generated_at": "2026-11-30T17:08:50+08:00",
+      "outputs": {
+        "assets/chapters-1-4/image1.png": "c0e100fff33b54a21064f02936450905a4c4c137deded3c155ac1ac48f326743",
+        "assets/chapters-1-4/image2.png": "67bb43c1a84377862a763f4035c85a9222e0ca91ca50f3bedd67544038d333b6",
+        "chapters-1-4/01.md": "c2ff2822cc7274c2d6568ae502c7288a0f1a638bbf72d54f77ca79ea93b3e8b7",
+        "chapters-1-4/02.md": "bc3044bde487e1b62c1eba43ab3b8bab9219fcf95f74b2e7656894f21d103851",
+        "chapters-1-4/03.md": "a790651bbc3634e695545505e338b8ab530801b28b90bb1c8f5ef120f5ddefa0",
+        "chapters-1-4/04.md": "55b47543b64bbd5f044f5b5583a0dca0fb2a75764cde58eb0984d484e7fd7fb7",
+        "chapters-1-4/05.md": "29973a6f75076d35f37b7cdae339cb22235e36d45a3d88df808441444cf79ab5"
+      }
+    },
+    "chapters-5-7": {
+      "word": "论文第五至七章-撰写框架与高阶学术范文模板-1129.docx",
+      "sha256": "84d8884d4b58bfbc8abbc26017cc039acca7aaeb22d0b3ca1de335c377132457",
+      "modified_at": "2026-11-30T17:09:05+08:00",
+      "source": {
+        "paragraphs_total": 442,
+        "paragraphs_with_text": 442,
+        "tables": 6,
+        "math": 0,
+        "notes": 0,
+        "drawings": 0
+      },
+      "extracted_paragraphs_with_text": 442,
+      "tables_in_markdown": 6,
+      "html_tables": 0,
+      "repaired_reader_table_grids": 4,
+      "math_in_markdown": 0,
+      "notes_in_markdown": 0,
+      "files": [
+        {
+          "path": "chapters-5-7/01.md",
+          "section": "卷首及说明"
+        },
+        {
+          "path": "chapters-5-7/02.md",
+          "section": "第五章 数字化实验中学生探究动机与证据推理的实证结果"
+        },
+        {
+          "path": "chapters-5-7/03.md",
+          "section": "第六章 分析与讨论"
+        },
+        {
+          "path": "chapters-5-7/04.md",
+          "section": "第七章 结论与展望"
+        }
+      ],
+      "issues": [],
+      "generated_at": "2026-11-30T17:10:05+08:00",
+      "outputs": {
+        "chapters-5-7/01.md": "34cc9c08b8da49195e7fdf680ca56eacff7e2d5afa856b090943ff35c241e104",
+        "chapters-5-7/02.md": "4120d67305aab6afe3fec3711013c564110a8ce2ef9264ca538402d3f9e99b8f",
+        "chapters-5-7/03.md": "6274d214f35a9bae8cc20bcbb7b63dd2f2fba13008c62e5b781ed802bce577ad",
+        "chapters-5-7/04.md": "0cbbbad2a1a0f2f89b28e31a47c1877539affeb41534cddedbd5ae69c3284f8f"
+      }
+    },
+    "appendix": {
+      "word": "附录-实证研究工具汇编-1129.docx",
+      "sha256": "723fa7aed75ca91c1c99eba7a487a55e650920a154f6ea27d5061348e14f6f54",
+      "modified_at": "2026-11-30T12:11:00+08:00",
+      "source": {
+        "paragraphs_total": 1083,
+        "paragraphs_with_text": 963,
+        "tables": 19,
+        "math": 0,
+        "notes": 0,
+        "drawings": 0
+      },
+      "extracted_paragraphs_with_text": 963,
+      "tables_in_markdown": 19,
+      "html_tables": 0,
+      "repaired_reader_table_grids": 1,
+      "math_in_markdown": 0,
+      "notes_in_markdown": 0,
+      "files": [
+        {
+          "path": "appendix/01.md",
+          "section": "卷首及说明"
+        },
+        {
+          "path": "appendix/02.md",
+          "section": "一、测量方案总览"
+        },
+        {
+          "path": "appendix/03.md",
+          "section": "二、量表"
+        },
+        {
+          "path": "appendix/04.md",
+          "section": "三、探究疑问卡与学习单"
+        },
+        {
+          "path": "appendix/05.md",
+          "section": "四、教案与提问脚本框架"
+        },
+        {
+          "path": "appendix/06.md",
+          "section": "五、刺激回忆访谈提纲"
+        },
+        {
+          "path": "appendix/07.md",
+          "section": "六、疑问编码手册"
+        },
+        {
+          "path": "appendix/08.md",
+          "section": "七、四重表征转换能力测试卷（辅助）"
+        },
+        {
+          "path": "appendix/09.md",
+          "section": "八、知情同意书"
+        }
+      ],
+      "issues": [],
+      "generated_at": "2026-11-30T17:08:50+08:00",
+      "outputs": {
+        "appendix/01.md": "69f4ae85e40a64be48cff207724d6b172c5a032a708ec038c1f9effb389d657a",
+        "appendix/02.md": "8a025200347a809349b61e781a579da6575632e6db0d1012d4dd43910d04ad5c",
+        "appendix/03.md": "30d76289bb2f7c44e5d0cbe5fa6149214bf0ed475e057e740ebcfb8b9eeae393",
+        "appendix/04.md": "d8c05b96a1e5649fa3ff88cc36aa2c51cd7705ac545e1272dfc0bf19140aa56d",
+        "appendix/05.md": "0c1023c0c287dc0ff1ed19e464b5901c82df313e5f87c6e6832ba1e5921e0ec9",
+        "appendix/06.md": "28b6c10b4e6969430512746abe41a03fb37ee1a21273d235a590773918ec8467",
+        "appendix/07.md": "eabf14352fe9aacb7b81c5dffc8cd5b41ce0831cb9c1cf13f56e56169000dd0c",
+        "appendix/08.md": "1df0253b3997e9d89ce32d8b0cf08bd772e91788cae094265c97e38fcd8de617",
+        "appendix/09.md": "d3d7143656e7410405ec766bf13295c17aa6cfeac7e47df9a9f6a2402e83129e"
+      }
+    },
+    "lesson-plan": {
+      "word": "离子反应复习课_30分钟教案_细化版.docx",
+      "sha256": "07f043df6a3f2a75fa781346033478315a7765cc76ab11532b18d977c31a1573",
+      "modified_at": "2026-11-30T11:56:04+08:00",
+      "source": {
+        "paragraphs_total": 100,
+        "paragraphs_with_text": 99,
+        "tables": 1,
+        "math": 0,
+        "notes": 0,
+        "drawings": 0
+      },
+      "extracted_paragraphs_with_text": 99,
+      "tables_in_markdown": 1,
+      "html_tables": 1,
+      "repaired_reader_table_grids": 0,
+      "math_in_markdown": 0,
+      "notes_in_markdown": 0,
+      "files": [
+        {
+          "path": "lesson-plan/01.md",
+          "section": "教案"
+        }
+      ],
+      "issues": [
+        "Word 包内资源 [`image1.png`](../assets/lesson-plan/image1.png) 未定位到正文引用；原图保留，待人工核验。"
+      ],
+      "generated_at": "2026-11-30T17:08:50+08:00",
+      "outputs": {
+        "assets/lesson-plan/image1.png": "a5d3474f5af231f8125369dda876031183f1c5ab4596931f32e4ac635cbe1b40",
+        "lesson-plan/01.md": "03a209058ab59cc793b3ee7bb341109932fd78f559a2c35ad48ad96e8c5206b9"
+      }
+    },
+    "worksheet": {
+      "word": "离子反应复习课_随堂学习单与研究工具.docx",
+      "sha256": "5ea4293a0c6cca4c3758f40cfa033b6de8cad0770ccd2d964ca8ba11b3c1c480",
+      "modified_at": "2026-11-30T11:56:04+08:00",
+      "source": {
+        "paragraphs_total": 23,
+        "paragraphs_with_text": 20,
+        "tables": 5,
+        "math": 0,
+        "notes": 0,
+        "drawings": 0
+      },
+      "extracted_paragraphs_with_text": 20,
+      "tables_in_markdown": 5,
+      "html_tables": 5,
+      "repaired_reader_table_grids": 0,
+      "math_in_markdown": 0,
+      "notes_in_markdown": 0,
+      "files": [
+        {
+          "path": "worksheet/01.md",
+          "section": "学习单"
+        }
+      ],
+      "issues": [],
+      "generated_at": "2026-11-30T17:08:50+08:00",
+      "outputs": {
+        "worksheet/01.md": "e1edb8f0a56623fb37b078150a509ae91eaf2b6354566ccb6ce99f0f79894dcd"
+      }
+    }
+  }
+}
