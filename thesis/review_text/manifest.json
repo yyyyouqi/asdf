@@ -55,20 +55,20 @@
     },
     "chapters-5-7": {
       "word": "论文第五至七章-撰写框架与高阶学术范文模板-1129.docx",
-      "sha256": "84d8884d4b58bfbc8abbc26017cc039acca7aaeb22d0b3ca1de335c377132457",
-      "modified_at": "2026-11-30T17:09:05+08:00",
+      "sha256": "31b3a0afab841d448fdc11b54a4e08fcc6f653250b246f5b1e1c15089deb9eed",
+      "modified_at": "2026-11-30T18:33:47+08:00",
       "source": {
-        "paragraphs_total": 442,
-        "paragraphs_with_text": 442,
+        "paragraphs_total": 447,
+        "paragraphs_with_text": 447,
         "tables": 6,
         "math": 0,
         "notes": 0,
         "drawings": 0
       },
-      "extracted_paragraphs_with_text": 442,
+      "extracted_paragraphs_with_text": 447,
       "tables_in_markdown": 6,
       "html_tables": 0,
-      "repaired_reader_table_grids": 4,
+      "repaired_reader_table_grids": 0,
       "math_in_markdown": 0,
       "notes_in_markdown": 0,
       "files": [
@@ -90,12 +90,12 @@
         }
       ],
       "issues": [],
-      "generated_at": "2026-11-30T17:10:05+08:00",
+      "generated_at": "2026-11-30T18:36:48+08:00",
       "outputs": {
-        "chapters-5-7/01.md": "34cc9c08b8da49195e7fdf680ca56eacff7e2d5afa856b090943ff35c241e104",
-        "chapters-5-7/02.md": "4120d67305aab6afe3fec3711013c564110a8ce2ef9264ca538402d3f9e99b8f",
-        "chapters-5-7/03.md": "6274d214f35a9bae8cc20bcbb7b63dd2f2fba13008c62e5b781ed802bce577ad",
-        "chapters-5-7/04.md": "0cbbbad2a1a0f2f89b28e31a47c1877539affeb41534cddedbd5ae69c3284f8f"
+        "chapters-5-7/01.md": "ea11a1dec7f9fde034bb5f58d6e41d7286c38a205154837381f1e2f756a71711",
+        "chapters-5-7/02.md": "c489bc4a5b3944c4d2093e91d1ec6e33c2a0809bd4a7d176a3f6f0726748da5d",
+        "chapters-5-7/03.md": "35611035a84475a10f9671bb0b47e9388328eaa2c9a45364e948867bfe233502",
+        "chapters-5-7/04.md": "f2c5e4676f229965d633479804a6a120b1948ad8ac04a6be1c9b8cd7ad298207"
       }
     },
     "appendix": {
