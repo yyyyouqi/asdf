@@ -3,8 +3,8 @@
   "documents": {
     "chapters-1-4": {
       "word": "论文修改稿-第一至四章-1129.docx",
-      "sha256": "81d732b24283867c92cfce4b7f37aa554fc54f982dabe27e93f84c7764d7bb79",
-      "modified_at": "2026-11-30T22:25:39+08:00",
+      "sha256": "b71d19929b23e054000dfa5f231125a42b7fa9dfa1b472876939658b5f93aaff",
+      "modified_at": "2026-12-03T14:32:57+08:00",
       "source": {
         "paragraphs_total": 755,
         "paragraphs_with_text": 735,
@@ -42,15 +42,15 @@
         }
       ],
       "issues": [],
-      "generated_at": "2026-11-30T22:27:00+08:00",
+      "generated_at": "2026-12-03T14:36:44+08:00",
       "outputs": {
         "assets/chapters-1-4/image1.png": "c0e100fff33b54a21064f02936450905a4c4c137deded3c155ac1ac48f326743",
         "assets/chapters-1-4/image2.png": "67bb43c1a84377862a763f4035c85a9222e0ca91ca50f3bedd67544038d333b6",
-        "chapters-1-4/01.md": "1be7069f8358bb15c289a1c637e99cef83798ab64ff3fbf5aad2ce3052aa3b65",
-        "chapters-1-4/02.md": "f23cdfa7ef20d1a07eae16385920761692759cc2e557a0f01037543463a09fe9",
-        "chapters-1-4/03.md": "3215a50dce226f1e74c64762876026a56bd329c767fd60faddd3ce66c7161efe",
-        "chapters-1-4/04.md": "d78aebf9c478662d3cb3b9a5ad1b9b7551342c69cb3d001872609a0f633ac5b6",
-        "chapters-1-4/05.md": "89a593a726599b50456dfcba8fefff84ec4215dcd01bd5b145162c2b1dcb9723"
+        "chapters-1-4/01.md": "a05b4e47d785e3a8967ed9444f27ef208bfa35a5ba43371ff793e5dd853c14c9",
+        "chapters-1-4/02.md": "24f8b1e87d4d02204f5992bb47c47d64ac54d4ba95803bad023ad10eef27d181",
+        "chapters-1-4/03.md": "a22c5fb944d8ad1a6adcd8f880b3a21896a1f2e2207d47475f365b1047e4ee14",
+        "chapters-1-4/04.md": "90b3f457ab6132596c0275c22e90c8e60b96e9a30ecfb327b0a6781c4e20aee3",
+        "chapters-1-4/05.md": "ac5d7f2b3b49f05d70321cf1379d586f8bcef12ac4adf42595bace7b6fbfa52a"
       }
     },
     "chapters-5-7": {
@@ -100,8 +100,8 @@
     },
     "appendix": {
       "word": "附录-实证研究工具汇编-1129.docx",
-      "sha256": "4b6e621eeec29d79e9ca541abdb66c7763a35057d74f521857851e0f7029b604",
-      "modified_at": "2026-11-30T22:25:41+08:00",
+      "sha256": "525556631fb508e01aa0ad518b1446c580e7ab4361041afdf505c2fafb002256",
+      "modified_at": "2026-12-03T14:34:29+08:00",
       "source": {
         "paragraphs_total": 1120,
         "paragraphs_with_text": 1000,
@@ -155,17 +155,17 @@
         }
       ],
       "issues": [],
-      "generated_at": "2026-11-30T22:27:00+08:00",
+      "generated_at": "2026-12-03T14:36:44+08:00",
       "outputs": {
-        "appendix/01.md": "dbbb6db3800dd83a96c25dfe393c71fda3f375d5da98ef8ac2478fcd0f01e85c",
-        "appendix/02.md": "3b887cb9b062cb9334a856abd393697b61a503f1f60a07f77dd69b5b3550f65f",
-        "appendix/03.md": "df25ef3573883318341077c28443f0d38fbd4ecac12e315a41f9206a08ff6a28",
-        "appendix/04.md": "774eb3a7ee2b6b3f033642441cdd3c44b2505bcdfdf072be97299d081554b432",
-        "appendix/05.md": "3fa78e6d7d9791fd999279d6352d437dc0dc93e8be3d83690e70c0a19fc2dfd9",
-        "appendix/06.md": "f07e9a331026a2dfce370300b55dfbcf6fb46e85b1521e6680f4ce601fdc7f8c",
-        "appendix/07.md": "3db1daa8d6647e316609301d7199124802ac3c1ea67594b6355b026bcb66edc9",
-        "appendix/08.md": "3c5ebb9cd338d034857352ceb0220bdb6ad4275669827e568548f38bcb4f2573",
-        "appendix/09.md": "7e55a743c9f43cb3be8bdff865d9e5477a0f04f9e294fa827a01aec6bb28ed52"
+        "appendix/01.md": "c12018a2c25a3fb61af5a04013a4025169d5559c57b9e816c906571f839221b0",
+        "appendix/02.md": "df27049d491903f7d582d21f8fb74e8cd44dfb73472631d4ec84c8ed67242e60",
+        "appendix/03.md": "8bbc5f36ac207f6e1a9d1b5ab4f4c716576dea8849d8f01e00cc101e73c1850e",
+        "appendix/04.md": "c3984782750d0b4aef62dd77713dff39a7f4708dea6effcc2d3392987d9e8c36",
+        "appendix/05.md": "03a8778cd795859f1d7558469f79270322f6449683f5d22c843f35baadf46bc8",
+        "appendix/06.md": "1b483eb96049d511e6649e048a40a04de7b5e026f53217b40758d6eaff0fa411",
+        "appendix/07.md": "df923467deb823e943d8240ecc54ec63c638cf5cd9c6214b4ded77cf112c73f4",
+        "appendix/08.md": "e317038c61a38b3d87e914fbc4ff771de5ce07e6de2becc84da2a0eab8c6fa50",
+        "appendix/09.md": "d9dedbb3941f83c0a87015edb07a83c1f95a3b29d9888e46dfbd24e367375224"
       }
     },
     "lesson-plan": {
@@ -200,8 +200,8 @@
     },
     "worksheet": {
       "word": "离子反应复习课_随堂学习单与研究工具.docx",
-      "sha256": "b4668576773f91573b3a905812cf53ff29133249978b024ce28fbb202b1446e1",
-      "modified_at": "2026-11-30T22:10:02+08:00",
+      "sha256": "49758a7221f159a2b8f65ca5f0793f724947ab81bf1315054314f427ffc87cd2",
+      "modified_at": "2026-12-03T14:32:57+08:00",
       "source": {
         "paragraphs_total": 25,
         "paragraphs_with_text": 22,
@@ -223,9 +223,9 @@
         }
       ],
       "issues": [],
-      "generated_at": "2026-11-30T22:11:58+08:00",
+      "generated_at": "2026-12-03T14:36:44+08:00",
       "outputs": {
-        "worksheet/01.md": "32015b388f5091903dce6ce60cef575ea19e546167939697b3b9e92e28353555"
+        "worksheet/01.md": "70fdbe5a0a7fdc1b1d98730f8e8b5b58c02cd399300d67d79bdf1d178ff20b62"
       }
     }
   }
